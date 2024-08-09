@@ -1,0 +1,1 @@
+Este documento traz uma visão geral do design e da arquitetura do sistema de gerenciamento de tarefas que estamos desenvolvendo. Nele, você encontrará as principais funcionalidades, decisões de design, fluxos de interação do usuário e algumas considerações sobre a implementação.
